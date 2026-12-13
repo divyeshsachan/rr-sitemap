@@ -1,0 +1,9 @@
+/.github
+/src
+/coverage
+
+.npmignore
+.eslintrc
+tsconfig.json
+vitest.config.ts
+prettier.config.js

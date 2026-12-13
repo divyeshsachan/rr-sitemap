@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "rootDir": "./src",
+    "allowJs": true,
+    "outDir": "./dist/esm",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "module": "ESNext",
+    "declarationDir": "./dist/@types",
+    "forceConsistentCasingInFileNames": true,
+    "ignoreDeprecations": "6.0",
+    "strict": true,
+    "declaration": true,
+    "strictNullChecks": true,
+    "skipLibCheck": true,
+    "types": [
+      "node",
+      "vitest/globals"
+    ]
+  },
+  "exclude": [
+    "node_modules",
+    "coverage"
+  ],
+  "include": [
+    "src/**/*.ts"
+  ]
+}
